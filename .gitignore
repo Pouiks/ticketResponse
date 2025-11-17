@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+
+# Base de connaissances générée
+data/
+
+# Dossier temporaire d'analyse
+temp/
+

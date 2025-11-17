@@ -1,0 +1,28 @@
+{
+  "name": "freshtickets-auto-reply-poc",
+  "version": "1.0.0",
+  "description": "POC pour suggérer automatiquement des réponses aux tickets Freshservice",
+  "main": "dist/suggestReply.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/suggestReply.ts",
+    "dev": "ts-node src/suggestReply.ts",
+    "index": "ts-node src/indexTickets.ts",
+    "index:update": "ts-node src/indexTickets.ts",
+    "stats": "ts-node src/stats.ts"
+  },
+  "keywords": ["freshservice", "openai", "support", "automation"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "openai": "^4.20.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
+
